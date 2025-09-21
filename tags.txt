@@ -79,7 +79,8 @@
 79.#condoms,main
 80.#skibidi_toilet,character
 81.#Hasane_Teto,character
-82.#Hatsune_Miku,character 
+82.#Hatsune_Miku,character
 83.#bunnysuit,main
 84.#bikini,main
-85.#Akita_Neru,character 
+85.#Akita_Neru,character
+86.#money,main
