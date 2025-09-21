@@ -85,3 +85,4 @@
 85.#Akita_Neru,character
 86.#money,main
 87.#niliu_chahui,character
+88.tokusaki_mio,character
