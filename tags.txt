@@ -84,5 +84,5 @@
 84.#bikini,main
 85.#Akita_Neru,character
 86.#money,main
-87.niliu_chahui,copyright
+87.niliu_chahui,artist
 88.tokusaki_mio,character
